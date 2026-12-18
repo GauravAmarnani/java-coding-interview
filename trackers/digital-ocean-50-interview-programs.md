@@ -48,8 +48,16 @@
 38.  How do you write an interface with default and static method
 39.  How do you create a functional interface
 40.  Show an example of using lambda expressions in Java
-41.  Show examples of overloading and overriding in Java 42 to 49 Guess
-     the output 50 Find 5 mistakes in the following code snippet
+41.  Show examples of overloading and overriding in Java 
+42.  Guess the output
+43.  Guess the output
+44.  Guess the output
+45.  Guess the output
+46.  Guess the output
+47.  Guess the output
+48.  Guess the output
+49.  Guess the output
+50.  Find 5 mistakes in the code snippet
 
 ## Bonus Questions (Challenges)
 
